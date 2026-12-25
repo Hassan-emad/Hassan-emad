@@ -2,7 +2,7 @@
 
 # Hi, I'm Hassan Emad
 
-**Mechanical designer into robotics, learning Python and building things with AI**
+**Mechanical engineering student focused on design, simulation and robotics**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-hassan--e--zein-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/hassan-e-zein)
 
@@ -10,6 +10,7 @@
 
 ## About me
 
+- Designing and simulating mechanical parts with SOLIDWORKS and ANSYS
 - Learning Python by building with it
 - Building apps and websites with AI tools like Claude Code and Antigravity
 - Exploring robotics, where mechanical design and code meet
@@ -23,7 +24,6 @@
 
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
 ![Antigravity](https://img.shields.io/badge/Antigravity-3C4043?style=for-the-badge&logo=google&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-5B6FD6?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-30363D?style=for-the-badge&logo=github&logoColor=white)
 ![PyCharm](https://img.shields.io/badge/PyCharm-087F5B?style=for-the-badge&logo=pycharm&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge)
