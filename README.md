@@ -1,22 +1,45 @@
-# Hi, I'm Hassan
+<div align="center">
 
-I'm into mechanical design and robotics. Here on GitHub I'm learning Python and building things with AI.
+# Hi, I'm Hassan Emad
 
-## What I'm doing now
+**Mechanical designer into robotics, learning Python and building things with AI**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-hassan--e--zein-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/hassan-e-zein)
+
+</div>
+
+## About me
 
 - Learning Python by building with it
 - Building apps and websites with AI tools like Claude Code
 - Exploring robotics, where mechanical design and code meet
 
-## Tools
+## Code
 
-- **Code:** Python (learning), C++
-- **Design and simulation:** SOLIDWORKS, ANSYS, MATLAB
+![Python](https://img.shields.io/badge/Python-learning-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+
+## AI and dev tools
+
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-30363D?style=for-the-badge&logo=github&logoColor=white)
+![PyCharm](https://img.shields.io/badge/PyCharm-087F5B?style=for-the-badge&logo=pycharm&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge)
+
+## Mechanical design and simulation
+
+![SOLIDWORKS](https://img.shields.io/badge/SOLIDWORKS-C8102E?style=for-the-badge)
+![ANSYS](https://img.shields.io/badge/ANSYS-8A6100?style=for-the-badge)
+![MATLAB](https://img.shields.io/badge/MATLAB-B34700?style=for-the-badge)
+![KeyShot](https://img.shields.io/badge/KeyShot-1F5FA8?style=for-the-badge)
 
 ## SOLIDWORKS certifications
 
-CSWA, CSWP, CSWPA (Sheet Metal, Drawings, Weldments, Surfacing), CSWP-Simulation, CSWP Flow Simulation
-
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/hassan-e-zein)
+![CSWP](https://img.shields.io/badge/CSWP-Professional-C8102E?style=flat-square)
+![CSWA](https://img.shields.io/badge/CSWA-Associate-C8102E?style=flat-square)
+![CSWP Simulation](https://img.shields.io/badge/CSWP-Simulation-C8102E?style=flat-square)
+![CSWP Flow Simulation](https://img.shields.io/badge/CSWP-Flow_Simulation-C8102E?style=flat-square)
+![CSWPA Sheet Metal](https://img.shields.io/badge/CSWPA-Sheet_Metal-C8102E?style=flat-square)
+![CSWPA Drawings](https://img.shields.io/badge/CSWPA-Drawings-C8102E?style=flat-square)
+![CSWPA Weldments](https://img.shields.io/badge/CSWPA-Weldments-C8102E?style=flat-square)
+![CSWPA Surfacing](https://img.shields.io/badge/CSWPA-Surfacing-C8102E?style=flat-square)
